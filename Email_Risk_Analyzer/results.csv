@@ -1,0 +1,11 @@
+id,risk_score,label,reasons,expected_label
+1,0,Low,No configured phishing warning signs detected.,Low
+2,0,Low,No configured phishing warning signs detected.,Low
+3,0,Low,No configured phishing warning signs detected.,Low
+4,0,Low,No configured phishing warning signs detected.,Low
+5,0,Low,No configured phishing warning signs detected.,Low
+6,7,High,Urgent or threatening language detected.; Possible request for sensitive information detected.,High
+7,7,High,Urgent or threatening language detected.; Possible request for sensitive information detected.,High
+8,9,High,Urgent or threatening language detected.; Attachment or download reference detected.; URL shortener detected: bit.ly,High
+9,10,High,Urgent or threatening language detected.; Possible request for sensitive information detected.; Link uses a raw IP address: 192.0.2.10,High
+10,8,High,Possible request for sensitive information detected.; Possible brand impersonation detected: paypa1.example,High

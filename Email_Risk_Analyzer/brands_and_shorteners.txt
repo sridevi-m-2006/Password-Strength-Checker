@@ -1,0 +1,18 @@
+
+# FICTIONAL BRAND DOMAINS
+paypal.example
+amazon.example
+microsoft.example
+google.example
+
+# LOOKALIKE EXAMPLES
+paypa1.example
+amaz0n.example
+micros0ft.example
+googIe.example
+
+# URL SHORTENERS
+bit.ly
+tinyurl.com
+t.co
+is.gd

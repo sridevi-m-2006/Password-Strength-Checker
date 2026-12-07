@@ -1,0 +1,11 @@
+id,email_text,expected_label
+1,"Hello, your monthly newsletter is ready. Read our latest technology articles at https://news.example/articles. Thank you.",Low
+2,"Your library book is due next Monday. Please visit the library website to check the return date.",Low
+3,"Thank you for registering for our online Python workshop. Your session details are available at https://training.example/schedule.",Low
+4,"Your order has been confirmed. You can review your order details in your account on our official store website.",Low
+5,"Your monthly statement is ready. Sign in through your usual banking application to review it. We will never ask for your OTP by email.",Low
+6,"URGENT! Your account will be suspended immediately. Click https://login.example/verify and enter your password to restore access.",High
+7,"Your payment is blocked. Send your bank account number, card details and OTP immediately to avoid account suspension.",High
+8,"Your package delivery has failed. Download the attached invoice immediately and verify your account using https://bit.ly/example-delivery.",High
+9,"Security alert! Your account requires verification. Visit http://192.0.2.10/login and enter your password and OTP immediately.",High
+10,"Your PayPal account is locked. Verify your identity now at https://paypa1.example/secure and provide your password.",High
